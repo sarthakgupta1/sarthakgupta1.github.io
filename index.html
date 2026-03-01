@@ -1,0 +1,407 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sarthak Gupta - Number Theory</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: Georgia, 'Times New Roman', serif;
+            line-height: 1.6;
+            color: #333;
+            background-color: #fff;
+        }
+        
+        #wrapper {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+        
+        #header {
+            border-bottom: 3px solid #333;
+            margin-bottom: 30px;
+            padding-bottom: 20px;
+        }
+        
+        #blog-title {
+            font-size: 2.5em;
+            margin-bottom: 10px;
+            font-weight: normal;
+        }
+        
+        #tagline {
+            font-size: 1.1em;
+            color: #666;
+            font-style: italic;
+        }
+        
+        #navigation {
+            margin-top: 20px;
+        }
+        
+        #nav-1 {
+            list-style: none;
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+            border-top: 1px solid #ddd;
+            border-bottom: 1px solid #ddd;
+            padding: 10px 0;
+        }
+        
+        #nav-1 li a {
+            color: #0066cc;
+            text-decoration: none;
+            font-weight: bold;
+        }
+        
+        #nav-1 li a:hover {
+            text-decoration: underline;
+        }
+        
+        .section {
+            margin-bottom: 40px;
+        }
+        
+        .section h2 {
+            font-size: 1.8em;
+            margin-bottom: 15px;
+            padding-bottom: 10px;
+            border-bottom: 2px solid #eee;
+        }
+        
+        .section h3 {
+            font-size: 1.3em;
+            margin-top: 20px;
+            margin-bottom: 10px;
+            color: #444;
+        }
+        
+        .info-grid {
+            display: grid;
+            grid-template-columns: 200px 1fr;
+            gap: 10px;
+            margin-bottom: 20px;
+        }
+        
+        .info-label {
+            font-weight: bold;
+            color: #555;
+        }
+        
+        .publication {
+            margin-bottom: 20px;
+            padding-left: 20px;
+            border-left: 3px solid #0066cc;
+        }
+        
+        .publication-title {
+            font-weight: bold;
+            margin-bottom: 5px;
+        }
+        
+        .conference-item, .teaching-item {
+            margin-bottom: 15px;
+        }
+        
+        .date {
+            font-weight: bold;
+            color: #0066cc;
+            display: inline-block;
+            min-width: 150px;
+        }
+        
+        .contact-info {
+            background-color: #f5f5f5;
+            padding: 20px;
+            border-radius: 5px;
+            margin-bottom: 20px;
+        }
+        
+        .contact-info p {
+            margin-bottom: 5px;
+        }
+        
+        a {
+            color: #0066cc;
+        }
+        
+        a:hover {
+            text-decoration: underline;
+        }
+        
+        ul {
+            margin-left: 20px;
+        }
+        
+        li {
+            margin-bottom: 8px;
+        }
+        
+        @media (max-width: 768px) {
+            #nav-1 {
+                flex-direction: column;
+                gap: 10px;
+            }
+            
+            .info-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div id="wrapper">
+        <div id="header">
+            <div id="title">
+                <h1 id="blog-title">Sarthak Gupta</h1>
+                <p id="tagline">Ph.D. Student in Number Theory | University of Debrecen, Hungary</p>
+            </div>
+            
+            <div id="navigation">
+                <ul id="nav-1">
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#research">Research</a></li>
+                    <li><a href="#publications">Publications</a></li>
+                    <li><a href="#teaching">Teaching</a></li>
+                    <li><a href="#talks">Talks</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+        
+        <div id="content">
+            <section id="about" class="section">
+                <h2>About Me</h2>
+                <div class="contact-info">
+                    <p><strong>Email:</strong> sarthakgupta1000@gmail.com</p>
+                    <p><strong>Phone:</strong> +91 9714634151</p>
+                    <p><strong>Current Position:</strong> Ph.D. student in Number Theory Research Group, University of Debrecen (September 2024 - Present)</p>
+                </div>
+                
+                <p>I am a Ph.D. student in the Number Theory Research Group at the University of Debrecen, Hungary. My research focuses on Diophantine equations, particularly generalizations of classical problems in number theory.</p>
+                
+                <h3>Education</h3>
+                <div class="info-grid">
+                    <div class="info-label">2021-2022</div>
+                    <div>Masters in Mathematics (ALGANT M2), University of Bordeaux, France</div>
+                    
+                    <div class="info-label">2020-2021</div>
+                    <div>Masters in Mathematics (ALGANT M1), Leiden University, Netherlands</div>
+                    
+                    <div class="info-label">2015-2020</div>
+                    <div>Five years Integrated Masters of Science (Mathematics), Sardar Vallabhbhai National Institute of Technology (SVNIT), Surat, India</div>
+                </div>
+                
+                <h3>Languages</h3>
+                <ul>
+                    <li><strong>English:</strong> Fluent (IELTS 7)</li>
+                    <li><strong>Hindi:</strong> Fluent, Native Language</li>
+                    <li><strong>French:</strong> A1-A2 level</li>
+                    <li><strong>German, Dutch:</strong> Beginner</li>
+                </ul>
+            </section>
+            
+            <section id="research" class="section">
+                <h2>Research</h2>
+                
+                <h3>Current Research (September 2024 - Present)</h3>
+                <div class="publication">
+                    <div class="publication-title">On a generalization of a problem of Erdős-Selfridge</div>
+                    <p><strong>Supervisor:</strong> Dr. Nora Varga, University of Debrecen, Hungary</p>
+                    <p>The Erdős-Selfridge theorem says that the product of consecutive positive integers is never a perfect power. As a generalization, we consider the equation x(x + 1)(x + 2)···(x + k − 1)(x + a₁)···(x + aₜ) = g(y) in integers x, y where k ≥ 2 and a₁, a₂, ···, aₜ are fixed integers and g(y) = yⁿ, ayⁿ + b (n ≥ 2) or g is an arbitrary polynomial. We prove finiteness statements using Schinzel-Tijdeman theorem, Brindza's result and the Bilu-Tichy theorem.</p>
+                </div>
+                
+                <h3>Master's Thesis - ALGANT (February 2022 - June 2022)</h3>
+                <div class="publication">
+                    <div class="publication-title">On the proof of Catalan's conjecture</div>
+                    <p><strong>Supervisor:</strong> Prof. Yuri Bilu, University of Bordeaux, France</p>
+                    <p>Catalan's conjecture states that 8 and 9 are the only consecutive perfect powers. In 2003, Preda Mihăilescu proved this conjecture due to his three beautiful theorems. I studied the proof of the first theorem of Mihăilescu in complete detail. The proof uses techniques from Cyclotomic fields, group rings and the Stickelberger theorem.</p>
+                </div>
+                
+                <h3>Undergraduate Thesis (January 2020 - March 2020)</h3>
+                <div class="publication">
+                    <div class="publication-title">Algebraic foundations for an approach to a conjecture of Coates</div>
+                    <p><strong>Supervisor:</strong> Prof. Preda Mihăilescu, Georg-August University of Göttingen, Germany</p>
+                    <p>Let p be an odd prime and the Zₚ-extension Q∞/Q with its intermediate fields Qₙ of degree pⁿ. The conjecture states that "The class group C(Qₙ) = {1} is trivial for all n ∈ N." I learned the basic concepts from Introduction to Cyclotomic Fields by Lawrence C. Washington and studied the conjecture using the Stickelberger elements.</p>
+                </div>
+                
+                <h3>Academic Merits & Awards</h3>
+                <ul>
+                    <li><strong>2025:</strong> Awarded travel grant for the Workshop: Recurrence, transcendence, and Diophantine approximation at Leiden University</li>
+                    <li><strong>2024:</strong> Awarded Stipendium Hungaricum scholarship for pursuing a Ph.D. at the University of Debrecen, Hungary</li>
+                    <li><strong>2023:</strong> Cleared National Board for Higher Mathematics (NBHM) Ph.D. Scholarship examination, shortlisted for interview</li>
+                    <li><strong>2023:</strong> Awarded Funding from CIMPA to attend research school</li>
+                    <li><strong>2021:</strong> Awarded Charpak Masters Scholarship by Campus France India to study M2 program</li>
+                    <li><strong>2020:</strong> Awarded 75% fee waiver in ALGANT Master's Program</li>
+                    <li><strong>2019:</strong> Awarded ~8000 Canadian Dollars for Mitacs Globalink Research Internship at Université Laval, Québec City, Canada</li>
+                    <li><strong>2017:</strong> Summer Research Fellowship Program of Indian Academy of Sciences at HRI, India</li>
+                </ul>
+            </section>
+            
+            <section id="publications" class="section">
+                <h2>Publications</h2>
+                <div class="publication">
+                    <div class="publication-title">A problem related to prime numbers</div>
+                    <p><strong>Authors:</strong> Sarthak Gupta, Kalyan Chakraborty</p>
+                    <p><strong>Published in:</strong> The Mathematics Student, July-December 2018</p>
+                    <p>In this paper, we solved a generalized problem related to prime numbers 'find n ∈ N, if n² is a square, n³ is a cube, n⁵ is a fifth power, ···, n/p is a pth power (for some finite prime p)' using techniques of linear algebra and elementary number theory. We also discussed further generalizations of the same problem.</p>
+                </div>
+            </section>
+            
+            <section id="teaching" class="section">
+                <h2>Teaching Experience</h2>
+                
+                <h3>University of Debrecen, Hungary</h3>
+                
+                <div class="teaching-item">
+                    <span class="date">Fall 2025</span>
+                    <ul>
+                        <li>Practice session for Introduction to Algebra and Number Theory</li>
+                        <li>Practice session for Introduction to Bio-Mathematics</li>
+                        <li>Foundation of Mathematics</li>
+                    </ul>
+                </div>
+                
+                <div class="teaching-item">
+                    <span class="date">Spring 2025</span>
+                    <ul>
+                        <li>Practice session for Linear Algebra 2</li>
+                        <li>Practice session for Mathematical Algorithm</li>
+                        <li>Foundation of Mathematics</li>
+                    </ul>
+                </div>
+                
+                <div class="teaching-item">
+                    <span class="date">Fall 2024</span>
+                    <ul>
+                        <li>Practice session for Introduction to Algebra and Number Theory</li>
+                        <li>Practice session for Introduction to Bio-Mathematics</li>
+                    </ul>
+                </div>
+                
+                <h3>Ashoka University, India</h3>
+                
+                <div class="teaching-item">
+                    <span class="date">Spring 2023</span>
+                    Teaching fellow for Quantitative Reasoning and Mathematical Thinking
+                </div>
+                
+                <div class="teaching-item">
+                    <span class="date">Fall 2022</span>
+                    Teaching fellow for Probability and Statistics
+                </div>
+            </section>
+            
+            <section id="talks" class="section">
+                <h2>Talks & Conferences</h2>
+                
+                <h3>Talks Given</h3>
+                <div class="conference-item">
+                    <span class="date">2025</span>
+                    <strong>On a Generalization of a Problem of Erdős-Selfridge</strong> presented at:
+                    <ul>
+                        <li>33èmes Journées Arithmétiques, University of Luxembourg</li>
+                        <li>26th Central European Number Theory Conference 2025, Paris Lodron University of Salzburg</li>
+                        <li>International Conference on Diophantine Equations, Polynomials and Related Areas 2025, ISI Delhi</li>
+                    </ul>
+                </div>
+                
+                <div class="conference-item">
+                    <span class="date">2020</span>
+                    <strong>A problem related to prime numbers</strong>, Indian Institute of Technology (IIT), Gandhinagar
+                </div>
+                
+                <h3>Conferences and Workshops Attended</h3>
+                
+                <div class="conference-item">
+                    <span class="date">Dec 17-19, 2025</span>
+                    Number Theory Workshop - Pintz 75, Alfréd Rényi Institute of Mathematics, Budapest
+                </div>
+                
+                <div class="conference-item">
+                    <span class="date">Oct 13-17, 2025</span>
+                    International Conference on Diophantine Equations, Polynomials and Related Areas (ICDEPRA)-2025, ISI Delhi, India
+                </div>
+                
+                <div class="conference-item">
+                    <span class="date">Oct 6-10, 2025</span>
+                    International Conference on Class Groups of Number Fields and Related Topics-2025, SRM University AP, Amaravati, India
+                </div>
+                
+                <div class="conference-item">
+                    <span class="date">Sep 8-12, 2025</span>
+                    26th Central European Number Theory Conference 2025, Paris Lodron University of Salzburg, Austria
+                </div>
+                
+                <div class="conference-item">
+                    <span class="date">Jul 23-27, 2025</span>
+                    Symposium of ALGANT Alumni Network, Będlewo Palace, Poland
+                </div>
+                
+                <div class="conference-item">
+                    <span class="date">Jul 14-18, 2025</span>
+                    Recurrence, transcendence, and Diophantine approximation, Lorentz Center, Leiden University, Netherlands
+                </div>
+                
+                <div class="conference-item">
+                    <span class="date">Jun 30 - Jul 4, 2025</span>
+                    33èmes Journées Arithmétiques, University of Luxembourg
+                </div>
+                
+                <div class="conference-item">
+                    <span class="date">Jun 16-19, 2025</span>
+                    Hypatia Graduate Summer School 2025, Centre de Recerca Matemàtica (CRM) Barcelona
+                </div>
+                
+                <p style="margin-top: 20px;"><em>Additional conferences from 2018-2024 available upon request.</em></p>
+            </section>
+            
+            <section id="contact" class="section">
+                <h2>Contact & References</h2>
+                
+                <div class="contact-info">
+                    <p><strong>Email:</strong> sarthakgupta1000@gmail.com</p>
+                    <p><strong>Phone:</strong> +91 9714634151</p>
+                </div>
+                
+                <h3>References</h3>
+                
+                <div class="info-grid">
+                    <div class="info-label">Prof. Kalyan Chakraborty</div>
+                    <div>
+                        Professor and Head<br>
+                        SRM University, Andhra Pradesh<br>
+                        Email: kalyan.c@srmap.edu.in
+                    </div>
+                    
+                    <div class="info-label">Prof. Florent Jouve</div>
+                    <div>
+                        Professor<br>
+                        University of Bordeaux<br>
+                        Email: florent.jouve@math.u-bordeaux.fr
+                    </div>
+                    
+                    <div class="info-label">Dr. Nora Varga</div>
+                    <div>
+                        Lecturer<br>
+                        University of Debrecen<br>
+                        Email: nvarga@science.unideb.hu
+                    </div>
+                </div>
+                
+                <h3>Skills</h3>
+                <p><strong>Programming Languages:</strong> C, R, Python, PARI/GP, MATLAB, Mathematica, SageMath, LaTeX</p>
+                <p><strong>Operating Systems:</strong> Linux (Ubuntu, Arch), Windows</p>
+            </section>
+        </div>
+    </div>
+</body>
+</html>
